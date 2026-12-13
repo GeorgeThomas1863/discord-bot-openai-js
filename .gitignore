@@ -5,8 +5,11 @@ config/
 .env
 
 .claude/pics/
+.claude/.pics/
 .claude/.tmp/
 settings.local.json
+
+docs/*
 
 # logs
 logs
